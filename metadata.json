@@ -1,0 +1,11 @@
+{
+  "name": "Remix Remix Password Hygiene \u0026 Vault Manager",
+  "description": "Enterprise-grade encrypted password vault with WebAuthn biometrics & passkeys, continuous hygiene auditor, reuse and weak password detector, breach alert scanner, and security intelligence dashboard.",
+  "requestFramePermissions": [
+    "clipboard-read",
+    "clipboard-write"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
